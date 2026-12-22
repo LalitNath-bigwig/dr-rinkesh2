@@ -8,7 +8,7 @@ A second, visually distinct design for Dr. Rinkesh Kumar Bansal's landing page, 
 |---|---|---|
 | Mood | Deep pine green, editorial, calm | Light and airy: sky blue + mint on white |
 | Fonts | Schibsted Grotesk + Figtree | Lexend (headings) + Nunito Sans (body) |
-| Hero | Text left, portrait in a dark green block | Flat pale-blue band; cut-out portrait rising out of a sky circle with two hairline echo rings (the scan signature), three static chips, booking bar overlapping the hero's bottom edge |
+| Hero | Text left, portrait in a dark green block | Flat pale-blue band; cut-out portrait rising out of a sky circle with two hairline echo rings (the scan signature) and a booking bar overlapping the hero's bottom edge |
 | Conditions | One interactive organ map | Card grid; each card has a real medical illustration of its organ |
 | Procedures | Large EUS panel + 3 cards | Separate EUS spotlight + tabbed procedures |
 | Booking CTA on desktop | Floating pair, right edge, centred | One grouped tab (Call above WhatsApp) stuck to the right edge, vertically centred, all screen sizes; labels slide out on hover |
@@ -37,7 +37,7 @@ A second, visually distinct design for Dr. Rinkesh Kumar Bansal's landing page, 
 - Headings are Lexend 500 (not 600), tracking `-0.015em`. Body and labels are Nunito Sans; buttons stay 600.
 - Shadows are neutral ink and small (`0 8px 24px -12px rgba(14,42,59,.28)`), always with a `ring-line` hairline. No coloured shadows.
 - Radius scale: controls 10–12px, cards 20px, media 24px, booking panel 32px (form inside it 16px). Buttons and tabs stay pills.
-- Eyebrows are plain coloured text, not pills. Icons sit bare in text colour, not in tinted tiles, except the quick-booking bar and hero chips.
+- Eyebrows are plain coloured text, not pills. Icons sit bare in text colour, not in tinted tiles, except the quick-booking bar.
 - Buttons: `transition-[background-color,transform]`, 200ms, colour change on hover and `active:scale-[0.98]` on press. No hover lifts, no `transition-all`.
 - `.on-dark` on the booking panel turns the focus outline white.
 
@@ -48,7 +48,6 @@ Hero H1: `2rem` phone, `2.5rem` from `sm`, `2.85rem` at `lg`. At 1366×768 the h
 One easing curve, `--ease-out: cubic-bezier(0.2, 0.7, 0.2, 1)`; 200ms for feedback, 600ms for entrances. Nothing loops.
 
 - `.reveal`: 12px fade-and-rise as elements enter the screen, run by `RevealObserver` (mounted once in `page.tsx`). Stagger with the `--d` CSS variable.
-- `.settle`: the three hero chips fade and rise once on load, after the portrait (500/650/800ms).
 - `.sonar`: three ultrasound rings sweep out of the EUS photo twice when it is revealed, then stop.
 - `CountUp`: the stats row counts up once. The server HTML holds the final numbers, so they're correct without JavaScript.
 - `.journey-line`: the transplant step line fills when the list is revealed.
